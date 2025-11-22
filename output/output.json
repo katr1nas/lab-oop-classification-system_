@@ -1,325 +1,5 @@
 {
-  "EARTH": [
-    {
-      "id": 0,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": [
-        "POINTY_EARS"
-      ]
-    },
-    {
-      "id": 2,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": [
-        "BLONDE"
-      ]
-    },
-    {
-      "id": 4,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": 17601,
-      "physicalTraits": []
-    },
-    {
-      "id": 8,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 12775,
-      "physicalTraits": []
-    },
-    {
-      "id": 18,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": 10026,
-      "physicalTraits": [
-        "POINTY_EARS"
-      ]
-    },
-    {
-      "id": 23,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": 81,
-      "physicalTraits": []
-    },
-    {
-      "id": 25,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": [
-        "SHORT",
-        "BULKY"
-      ]
-    },
-    {
-      "id": 29,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 10461,
-      "physicalTraits": []
-    },
-    {
-      "id": 30,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": [
-        "POINTY_EARS"
-      ]
-    },
-    {
-      "id": 35,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": 184,
-      "physicalTraits": [
-        "SHORT",
-        "BULKY"
-      ]
-    },
-    {
-      "id": 43,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 107,
-      "physicalTraits": [
-        "SHORT"
-      ]
-    },
-    {
-      "id": 59,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 118,
-      "physicalTraits": [
-        "SHORT"
-      ]
-    },
-    {
-      "id": 62,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": [
-        "POINTY_EARS"
-      ]
-    },
-    {
-      "id": 66,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": [
-        "SHORT"
-      ]
-    },
-    {
-      "id": 70,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 148,
-      "physicalTraits": [
-        "SHORT",
-        "BULKY"
-      ]
-    },
-    {
-      "id": 72,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 124,
-      "physicalTraits": [
-        "BULKY"
-      ]
-    },
-    {
-      "id": 81,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 1112,
-      "physicalTraits": [
-        "BLONDE",
-        "POINTY_EARS"
-      ]
-    },
-    {
-      "id": 84,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": [
-        "SHORT",
-        "BULKY"
-      ]
-    },
-    {
-      "id": 93,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": 9719,
-      "physicalTraits": []
-    },
-    {
-      "id": 96,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": [
-        "BULKY"
-      ]
-    },
-    {
-      "id": 109,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 23,
-      "physicalTraits": [
-        "BULKY",
-        "SHORT"
-      ]
-    },
-    {
-      "id": 110,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": 178,
-      "physicalTraits": [
-        "SHORT"
-      ]
-    },
-    {
-      "id": 117,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 35,
-      "physicalTraits": [
-        "BULKY",
-        "SHORT"
-      ]
-    },
-    {
-      "id": 120,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": [
-        "BULKY"
-      ]
-    },
-    {
-      "id": 123,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": 42,
-      "physicalTraits": [
-        "BULKY",
-        "SHORT"
-      ]
-    },
-    {
-      "id": 129,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 6606,
-      "physicalTraits": [
-        "BLONDE",
-        "POINTY_EARS"
-      ]
-    },
-    {
-      "id": 134,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 14388,
-      "physicalTraits": [
-        "BLONDE",
-        "POINTY_EARS"
-      ]
-    },
-    {
-      "id": 137,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 7128,
-      "physicalTraits": []
-    },
-    {
-      "id": 151,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": []
-    },
-    {
-      "id": 155,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 18957,
-      "physicalTraits": [
-        "POINTY_EARS",
-        "BLONDE"
-      ]
-    },
-    {
-      "id": 163,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 13035,
-      "physicalTraits": []
-    },
-    {
-      "id": 166,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 14694,
-      "physicalTraits": []
-    },
-    {
-      "id": 181,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": [
-        "POINTY_EARS",
-        "BLONDE"
-      ]
-    },
-    {
-      "id": 187,
-      "isHumanoid": null,
-      "originPlanet": "EARTH",
-      "age": null,
-      "physicalTraits": [
-        "BLONDE",
-        "POINTY_EARS"
-      ]
-    },
-    {
-      "id": 192,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 14463,
-      "physicalTraits": []
-    },
-    {
-      "id": 197,
-      "isHumanoid": true,
-      "originPlanet": "EARTH",
-      "age": 13,
-      "physicalTraits": [
-        "SHORT",
-        "BULKY"
-      ]
-    }
-  ],
-  "KASHYYYK": [
+  "Star Wars": [
     {
       "id": 1,
       "isHumanoid": false,
@@ -338,16 +18,6 @@
       ]
     },
     {
-      "id": 11,
-      "isHumanoid": null,
-      "originPlanet": "KASHYYYK",
-      "age": null,
-      "physicalTraits": [
-        "TALL",
-        "HAIRY"
-      ]
-    },
-    {
       "id": 12,
       "isHumanoid": false,
       "originPlanet": "KASHYYYK",
@@ -355,11 +25,21 @@
       "physicalTraits": []
     },
     {
-      "id": 26,
-      "isHumanoid": null,
-      "originPlanet": "KASHYYYK",
+      "id": 16,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
       "age": null,
       "physicalTraits": []
+    },
+    {
+      "id": 31,
+      "isHumanoid": false,
+      "originPlanet": null,
+      "age": 33,
+      "physicalTraits": [
+        "HAIRY",
+        "SHORT"
+      ]
     },
     {
       "id": 39,
@@ -371,6 +51,42 @@
       ]
     },
     {
+      "id": 40,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": 17,
+      "physicalTraits": [
+        "HAIRY"
+      ]
+    },
+    {
+      "id": 41,
+      "isHumanoid": false,
+      "originPlanet": null,
+      "age": 3,
+      "physicalTraits": [
+        "SHORT",
+        "HAIRY"
+      ]
+    },
+    {
+      "id": 42,
+      "isHumanoid": false,
+      "originPlanet": null,
+      "age": 268,
+      "physicalTraits": [
+        "HAIRY",
+        "TALL"
+      ]
+    },
+    {
+      "id": 50,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": 53,
+      "physicalTraits": []
+    },
+    {
       "id": 52,
       "isHumanoid": false,
       "originPlanet": "KASHYYYK",
@@ -378,6 +94,16 @@
       "physicalTraits": [
         "TALL",
         "HAIRY"
+      ]
+    },
+    {
+      "id": 63,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": 3,
+      "physicalTraits": [
+        "HAIRY",
+        "SHORT"
       ]
     },
     {
@@ -391,11 +117,75 @@
       ]
     },
     {
+      "id": 79,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": null,
+      "physicalTraits": [
+        "HAIRY"
+      ]
+    },
+    {
       "id": 80,
       "isHumanoid": false,
       "originPlanet": "KASHYYYK",
       "age": 101,
       "physicalTraits": []
+    },
+    {
+      "id": 89,
+      "isHumanoid": false,
+      "originPlanet": null,
+      "age": 17,
+      "physicalTraits": [
+        "HAIRY"
+      ]
+    },
+    {
+      "id": 94,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": null,
+      "physicalTraits": []
+    },
+    {
+      "id": 97,
+      "isHumanoid": false,
+      "originPlanet": null,
+      "age": 285,
+      "physicalTraits": [
+        "TALL",
+        "HAIRY"
+      ]
+    },
+    {
+      "id": 99,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": 1,
+      "physicalTraits": [
+        "SHORT",
+        "HAIRY"
+      ]
+    },
+    {
+      "id": 100,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": 4,
+      "physicalTraits": [
+        "SHORT",
+        "HAIRY"
+      ]
+    },
+    {
+      "id": 101,
+      "isHumanoid": false,
+      "originPlanet": null,
+      "age": 50,
+      "physicalTraits": [
+        "HAIRY"
+      ]
     },
     {
       "id": 105,
@@ -423,6 +213,15 @@
       ]
     },
     {
+      "id": 126,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": 60,
+      "physicalTraits": [
+        "SHORT"
+      ]
+    },
+    {
       "id": 132,
       "isHumanoid": false,
       "originPlanet": "KASHYYYK",
@@ -430,6 +229,51 @@
       "physicalTraits": [
         "HAIRY",
         "TALL"
+      ]
+    },
+    {
+      "id": 143,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": null,
+      "physicalTraits": [
+        "SHORT",
+        "HAIRY"
+      ]
+    },
+    {
+      "id": 158,
+      "isHumanoid": false,
+      "originPlanet": null,
+      "age": 265,
+      "physicalTraits": [
+        "HAIRY",
+        "TALL"
+      ]
+    },
+    {
+      "id": 161,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": 58,
+      "physicalTraits": []
+    },
+    {
+      "id": 162,
+      "isHumanoid": false,
+      "originPlanet": null,
+      "age": 188,
+      "physicalTraits": [
+        "TALL"
+      ]
+    },
+    {
+      "id": 175,
+      "isHumanoid": false,
+      "originPlanet": null,
+      "age": 17,
+      "physicalTraits": [
+        "HAIRY"
       ]
     },
     {
@@ -443,6 +287,24 @@
       ]
     },
     {
+      "id": 180,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": 31,
+      "physicalTraits": [
+        "SHORT"
+      ]
+    },
+    {
+      "id": 182,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": null,
+      "physicalTraits": [
+        "SHORT"
+      ]
+    },
+    {
       "id": 183,
       "isHumanoid": false,
       "originPlanet": "KASHYYYK",
@@ -451,6 +313,13 @@
         "HAIRY",
         "TALL"
       ]
+    },
+    {
+      "id": 186,
+      "isHumanoid": false,
+      "originPlanet": "ENDOR",
+      "age": 18,
+      "physicalTraits": []
     },
     {
       "id": 193,
@@ -469,142 +338,51 @@
       "physicalTraits": []
     }
   ],
-  "UNKNOWN": [
+  "Marvel": [
     {
-      "id": 5,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 5955,
-      "physicalTraits": []
-    },
-    {
-      "id": 24,
+      "id": 15,
       "isHumanoid": true,
-      "originPlanet": null,
-      "age": 12488,
-      "physicalTraits": []
-    },
-    {
-      "id": 27,
-      "isHumanoid": true,
-      "originPlanet": null,
-      "age": 19272,
-      "physicalTraits": [
-        "POINTY_EARS"
-      ]
-    },
-    {
-      "id": 28,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 175,
-      "physicalTraits": []
-    },
-    {
-      "id": 31,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": 33,
-      "physicalTraits": [
-        "HAIRY",
-        "SHORT"
-      ]
-    },
-    {
-      "id": 33,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 134,
-      "physicalTraits": [
-        "SHORT"
-      ]
-    },
-    {
-      "id": 36,
-      "isHumanoid": true,
-      "originPlanet": null,
-      "age": null,
-      "physicalTraits": []
-    },
-    {
-      "id": 41,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": 3,
-      "physicalTraits": [
-        "SHORT",
-        "HAIRY"
-      ]
-    },
-    {
-      "id": 42,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": 268,
-      "physicalTraits": [
-        "HAIRY",
-        "TALL"
-      ]
-    },
-    {
-      "id": 44,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": null,
-      "physicalTraits": []
-    },
-    {
-      "id": 47,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 153,
-      "physicalTraits": [
-        "TALL"
-      ]
-    },
-    {
-      "id": 49,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 4,
-      "physicalTraits": [
-        "BULKY",
-        "SHORT"
-      ]
-    },
-    {
-      "id": 58,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 18934,
-      "physicalTraits": [
-        "BLONDE"
-      ]
-    },
-    {
-      "id": 60,
-      "isHumanoid": true,
-      "originPlanet": null,
-      "age": null,
-      "physicalTraits": []
-    },
-    {
-      "id": 61,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 2954,
+      "originPlanet": "ASGARD",
+      "age": 3566,
       "physicalTraits": [
         "BLONDE",
         "TALL"
       ]
     },
     {
-      "id": 65,
+      "id": 22,
       "isHumanoid": true,
-      "originPlanet": null,
-      "age": 30,
+      "originPlanet": "ASGARD",
+      "age": 2705,
       "physicalTraits": [
-        "EXTRA_ARMS"
+        "TALL",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 45,
+      "isHumanoid": true,
+      "originPlanet": "ASGARD",
+      "age": 3731,
+      "physicalTraits": []
+    },
+    {
+      "id": 55,
+      "isHumanoid": true,
+      "originPlanet": "ASGARD",
+      "age": null,
+      "physicalTraits": [
+        "BLONDE",
+        "TALL"
+      ]
+    },
+    {
+      "id": 56,
+      "isHumanoid": true,
+      "originPlanet": "ASGARD",
+      "age": null,
+      "physicalTraits": [
+        "BLONDE"
       ]
     },
     {
@@ -618,128 +396,55 @@
       ]
     },
     {
-      "id": 78,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 6094,
+      "id": 74,
+      "isHumanoid": true,
+      "originPlanet": "ASGARD",
+      "age": null,
+      "physicalTraits": [
+        "BLONDE",
+        "TALL"
+      ]
+    },
+    {
+      "id": 90,
+      "isHumanoid": true,
+      "originPlanet": "ASGARD",
+      "age": 3526,
+      "physicalTraits": [
+        "TALL"
+      ]
+    },
+    {
+      "id": 95,
+      "isHumanoid": true,
+      "originPlanet": "ASGARD",
+      "age": 2340,
+      "physicalTraits": [
+        "TALL"
+      ]
+    },
+    {
+      "id": 103,
+      "isHumanoid": true,
+      "originPlanet": "ASGARD",
+      "age": 1446,
       "physicalTraits": []
     },
     {
-      "id": 82,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 10791,
-      "physicalTraits": [
-        "POINTY_EARS"
-      ]
-    },
-    {
-      "id": 83,
+      "id": 112,
       "isHumanoid": true,
-      "originPlanet": null,
-      "age": 88,
-      "physicalTraits": [
-        "EXTRA_ARMS",
-        "EXTRA_HEAD"
-      ]
-    },
-    {
-      "id": 86,
-      "isHumanoid": null,
-      "originPlanet": null,
+      "originPlanet": "ASGARD",
       "age": null,
       "physicalTraits": []
     },
     {
-      "id": 89,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": 17,
-      "physicalTraits": [
-        "HAIRY"
-      ]
-    },
-    {
-      "id": 97,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": 285,
-      "physicalTraits": [
-        "TALL",
-        "HAIRY"
-      ]
-    },
-    {
-      "id": 101,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": 50,
-      "physicalTraits": [
-        "HAIRY"
-      ]
-    },
-    {
-      "id": 102,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 29,
-      "physicalTraits": []
-    },
-    {
-      "id": 104,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": 64,
-      "physicalTraits": [
-        "GREEN"
-      ]
-    },
-    {
-      "id": 111,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 82,
-      "physicalTraits": []
-    },
-    {
-      "id": 113,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 14,
-      "physicalTraits": []
-    },
-    {
-      "id": 114,
+      "id": 124,
       "isHumanoid": true,
-      "originPlanet": null,
-      "age": null,
+      "originPlanet": "ASGARD",
+      "age": 4869,
       "physicalTraits": [
-        "BULKY",
-        "SHORT"
-      ]
-    },
-    {
-      "id": 128,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": null,
-      "physicalTraits": []
-    },
-    {
-      "id": 130,
-      "isHumanoid": true,
-      "originPlanet": null,
-      "age": 1463,
-      "physicalTraits": []
-    },
-    {
-      "id": 133,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": 153,
-      "physicalTraits": [
-        "BULKY",
-        "GREEN"
+        "BLONDE",
+        "TALL"
       ]
     },
     {
@@ -753,43 +458,10 @@
       ]
     },
     {
-      "id": 139,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 183,
-      "physicalTraits": []
-    },
-    {
-      "id": 142,
+      "id": 140,
       "isHumanoid": true,
-      "originPlanet": null,
-      "age": 114,
-      "physicalTraits": []
-    },
-    {
-      "id": 145,
-      "isHumanoid": true,
-      "originPlanet": null,
-      "age": 89,
-      "physicalTraits": [
-        "EXTRA_HEAD"
-      ]
-    },
-    {
-      "id": 146,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 169,
-      "physicalTraits": [
-        "SHORT",
-        "BULKY"
-      ]
-    },
-    {
-      "id": 147,
-      "isHumanoid": true,
-      "originPlanet": null,
-      "age": null,
+      "originPlanet": "ASGARD",
+      "age": 4297,
       "physicalTraits": []
     },
     {
@@ -802,83 +474,33 @@
       ]
     },
     {
-      "id": 149,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 43,
-      "physicalTraits": [
-        "SHORT"
-      ]
-    },
-    {
-      "id": 153,
+      "id": 160,
       "isHumanoid": true,
-      "originPlanet": null,
-      "age": 3701,
-      "physicalTraits": []
-    },
-    {
-      "id": 158,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": 265,
-      "physicalTraits": [
-        "HAIRY",
-        "TALL"
-      ]
-    },
-    {
-      "id": 162,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": 188,
-      "physicalTraits": [
-        "TALL"
-      ]
-    },
-    {
-      "id": 164,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 3783,
+      "originPlanet": "ASGARD",
+      "age": 1134,
       "physicalTraits": [
         "TALL",
         "BLONDE"
       ]
     },
     {
-      "id": 165,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": null,
-      "physicalTraits": [
-        "GREEN",
-        "BULKY"
-      ]
-    },
-    {
-      "id": 168,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": null,
-      "physicalTraits": []
-    },
-    {
-      "id": 175,
-      "isHumanoid": false,
-      "originPlanet": null,
-      "age": 17,
-      "physicalTraits": [
-        "HAIRY"
-      ]
-    },
-    {
-      "id": 184,
+      "id": 173,
       "isHumanoid": true,
-      "originPlanet": null,
-      "age": 64,
+      "originPlanet": "ASGARD",
+      "age": 1732,
       "physicalTraits": [
-        "SHORT"
+        "TALL",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 176,
+      "isHumanoid": true,
+      "originPlanet": "ASGARD",
+      "age": 289,
+      "physicalTraits": [
+        "TALL",
+        "BLONDE"
       ]
     },
     {
@@ -891,33 +513,37 @@
       ]
     },
     {
-      "id": 190,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 4555,
-      "physicalTraits": [
-        "BLONDE",
-        "POINTY_EARS"
-      ]
-    },
-    {
-      "id": 199,
-      "isHumanoid": null,
-      "originPlanet": null,
-      "age": 26,
-      "physicalTraits": [
-        "GREEN",
-        "BULKY"
-      ]
+      "id": 194,
+      "isHumanoid": true,
+      "originPlanet": "ASGARD",
+      "age": 1123,
+      "physicalTraits": []
     }
   ],
-  "VOGSPHERE": [
+  "Hitchhiker": [
     {
       "id": 6,
       "isHumanoid": null,
       "originPlanet": "VOGSPHERE",
       "age": 144,
       "physicalTraits": []
+    },
+    {
+      "id": 7,
+      "isHumanoid": null,
+      "originPlanet": "BETELGEUSE",
+      "age": 51,
+      "physicalTraits": []
+    },
+    {
+      "id": 9,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 74,
+      "physicalTraits": [
+        "EXTRA_HEAD",
+        "EXTRA_ARMS"
+      ]
     },
     {
       "id": 10,
@@ -947,6 +573,34 @@
       ]
     },
     {
+      "id": 19,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 77,
+      "physicalTraits": [
+        "EXTRA_ARMS"
+      ]
+    },
+    {
+      "id": 20,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": null,
+      "physicalTraits": [
+        "EXTRA_ARMS"
+      ]
+    },
+    {
+      "id": 21,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 82,
+      "physicalTraits": [
+        "EXTRA_ARMS",
+        "EXTRA_HEAD"
+      ]
+    },
+    {
       "id": 32,
       "isHumanoid": null,
       "originPlanet": "VOGSPHERE",
@@ -954,6 +608,32 @@
       "physicalTraits": [
         "BULKY"
       ]
+    },
+    {
+      "id": 34,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 8,
+      "physicalTraits": [
+        "EXTRA_ARMS",
+        "EXTRA_HEAD"
+      ]
+    },
+    {
+      "id": 37,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": null,
+      "physicalTraits": [
+        "EXTRA_HEAD"
+      ]
+    },
+    {
+      "id": 38,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 3,
+      "physicalTraits": []
     },
     {
       "id": 46,
@@ -967,6 +647,23 @@
       "isHumanoid": false,
       "originPlanet": "VOGSPHERE",
       "age": 6,
+      "physicalTraits": []
+    },
+    {
+      "id": 49,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 4,
+      "physicalTraits": [
+        "BULKY",
+        "SHORT"
+      ]
+    },
+    {
+      "id": 51,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 75,
       "physicalTraits": []
     },
     {
@@ -987,6 +684,15 @@
       "physicalTraits": [
         "GREEN",
         "BULKY"
+      ]
+    },
+    {
+      "id": 65,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": 30,
+      "physicalTraits": [
+        "EXTRA_ARMS"
       ]
     },
     {
@@ -1033,6 +739,16 @@
       ]
     },
     {
+      "id": 83,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": 88,
+      "physicalTraits": [
+        "EXTRA_ARMS",
+        "EXTRA_HEAD"
+      ]
+    },
+    {
       "id": 85,
       "isHumanoid": false,
       "originPlanet": "VOGSPHERE",
@@ -1057,10 +773,46 @@
       "physicalTraits": []
     },
     {
+      "id": 104,
+      "isHumanoid": false,
+      "originPlanet": null,
+      "age": 64,
+      "physicalTraits": [
+        "GREEN"
+      ]
+    },
+    {
       "id": 107,
       "isHumanoid": false,
       "originPlanet": "VOGSPHERE",
       "age": 124,
+      "physicalTraits": []
+    },
+    {
+      "id": 114,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": null,
+      "physicalTraits": [
+        "BULKY",
+        "SHORT"
+      ]
+    },
+    {
+      "id": 115,
+      "isHumanoid": null,
+      "originPlanet": "BETELGEUSE",
+      "age": null,
+      "physicalTraits": [
+        "EXTRA_HEAD",
+        "EXTRA_ARMS"
+      ]
+    },
+    {
+      "id": 116,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 97,
       "physicalTraits": []
     },
     {
@@ -1071,6 +823,15 @@
       "physicalTraits": [
         "BULKY",
         "GREEN"
+      ]
+    },
+    {
+      "id": 119,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": null,
+      "physicalTraits": [
+        "EXTRA_ARMS"
       ]
     },
     {
@@ -1091,6 +852,16 @@
       ]
     },
     {
+      "id": 127,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": null,
+      "physicalTraits": [
+        "EXTRA_ARMS",
+        "EXTRA_HEAD"
+      ]
+    },
+    {
       "id": 131,
       "isHumanoid": false,
       "originPlanet": "VOGSPHERE",
@@ -1098,6 +869,16 @@
       "physicalTraits": [
         "GREEN",
         "BULKY"
+      ]
+    },
+    {
+      "id": 133,
+      "isHumanoid": false,
+      "originPlanet": null,
+      "age": 153,
+      "physicalTraits": [
+        "BULKY",
+        "GREEN"
       ]
     },
     {
@@ -1124,12 +905,93 @@
       "physicalTraits": []
     },
     {
+      "id": 144,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 38,
+      "physicalTraits": []
+    },
+    {
+      "id": 145,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": 89,
+      "physicalTraits": [
+        "EXTRA_HEAD"
+      ]
+    },
+    {
+      "id": 146,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 169,
+      "physicalTraits": [
+        "SHORT",
+        "BULKY"
+      ]
+    },
+    {
+      "id": 150,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 46,
+      "physicalTraits": [
+        "EXTRA_ARMS"
+      ]
+    },
+    {
+      "id": 152,
+      "isHumanoid": null,
+      "originPlanet": "BETELGEUSE",
+      "age": 19,
+      "physicalTraits": [
+        "EXTRA_HEAD",
+        "EXTRA_ARMS"
+      ]
+    },
+    {
+      "id": 154,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 98,
+      "physicalTraits": []
+    },
+    {
       "id": 156,
       "isHumanoid": false,
       "originPlanet": "VOGSPHERE",
       "age": 72,
       "physicalTraits": [
         "GREEN"
+      ]
+    },
+    {
+      "id": 157,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 73,
+      "physicalTraits": [
+        "EXTRA_ARMS",
+        "EXTRA_HEAD"
+      ]
+    },
+    {
+      "id": 165,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": null,
+      "physicalTraits": [
+        "GREEN",
+        "BULKY"
+      ]
+    },
+    {
+      "id": 167,
+      "isHumanoid": true,
+      "originPlanet": "BETELGEUSE",
+      "age": 6,
+      "physicalTraits": [
+        "EXTRA_ARMS"
       ]
     },
     {
@@ -1159,192 +1021,17 @@
       ]
     },
     {
-      "id": 174,
-      "isHumanoid": false,
-      "originPlanet": "VOGSPHERE",
-      "age": 200,
-      "physicalTraits": []
-    },
-    {
-      "id": 188,
-      "isHumanoid": false,
-      "originPlanet": "VOGSPHERE",
-      "age": 114,
-      "physicalTraits": []
-    }
-  ],
-  "BETELGEUSE": [
-    {
-      "id": 7,
-      "isHumanoid": null,
-      "originPlanet": "BETELGEUSE",
-      "age": 51,
-      "physicalTraits": []
-    },
-    {
-      "id": 9,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 74,
-      "physicalTraits": [
-        "EXTRA_HEAD",
-        "EXTRA_ARMS"
-      ]
-    },
-    {
-      "id": 19,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 77,
-      "physicalTraits": [
-        "EXTRA_ARMS"
-      ]
-    },
-    {
-      "id": 20,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": null,
-      "physicalTraits": [
-        "EXTRA_ARMS"
-      ]
-    },
-    {
-      "id": 21,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 82,
-      "physicalTraits": [
-        "EXTRA_ARMS",
-        "EXTRA_HEAD"
-      ]
-    },
-    {
-      "id": 34,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 8,
-      "physicalTraits": [
-        "EXTRA_ARMS",
-        "EXTRA_HEAD"
-      ]
-    },
-    {
-      "id": 37,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": null,
-      "physicalTraits": [
-        "EXTRA_HEAD"
-      ]
-    },
-    {
-      "id": 38,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 3,
-      "physicalTraits": []
-    },
-    {
-      "id": 51,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 75,
-      "physicalTraits": []
-    },
-    {
-      "id": 115,
-      "isHumanoid": null,
-      "originPlanet": "BETELGEUSE",
-      "age": null,
-      "physicalTraits": [
-        "EXTRA_HEAD",
-        "EXTRA_ARMS"
-      ]
-    },
-    {
-      "id": 116,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 97,
-      "physicalTraits": []
-    },
-    {
-      "id": 119,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": null,
-      "physicalTraits": [
-        "EXTRA_ARMS"
-      ]
-    },
-    {
-      "id": 127,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": null,
-      "physicalTraits": [
-        "EXTRA_ARMS",
-        "EXTRA_HEAD"
-      ]
-    },
-    {
-      "id": 144,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 38,
-      "physicalTraits": []
-    },
-    {
-      "id": 150,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 46,
-      "physicalTraits": [
-        "EXTRA_ARMS"
-      ]
-    },
-    {
-      "id": 152,
-      "isHumanoid": null,
-      "originPlanet": "BETELGEUSE",
-      "age": 19,
-      "physicalTraits": [
-        "EXTRA_HEAD",
-        "EXTRA_ARMS"
-      ]
-    },
-    {
-      "id": 154,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 98,
-      "physicalTraits": []
-    },
-    {
-      "id": 157,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 73,
-      "physicalTraits": [
-        "EXTRA_ARMS",
-        "EXTRA_HEAD"
-      ]
-    },
-    {
-      "id": 167,
-      "isHumanoid": true,
-      "originPlanet": "BETELGEUSE",
-      "age": 6,
-      "physicalTraits": [
-        "EXTRA_ARMS"
-      ]
-    },
-    {
       "id": 172,
       "isHumanoid": null,
       "originPlanet": "BETELGEUSE",
       "age": 20,
+      "physicalTraits": []
+    },
+    {
+      "id": 174,
+      "isHumanoid": false,
+      "originPlanet": "VOGSPHERE",
+      "age": 200,
       "physicalTraits": []
     },
     {
@@ -1364,6 +1051,13 @@
       ]
     },
     {
+      "id": 188,
+      "isHumanoid": false,
+      "originPlanet": "VOGSPHERE",
+      "age": 114,
+      "physicalTraits": []
+    },
+    {
       "id": 196,
       "isHumanoid": null,
       "originPlanet": "BETELGEUSE",
@@ -1378,17 +1072,266 @@
       "physicalTraits": [
         "EXTRA_HEAD"
       ]
+    },
+    {
+      "id": 199,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 26,
+      "physicalTraits": [
+        "GREEN",
+        "BULKY"
+      ]
     }
   ],
-  "ASGARD": [
+  "Lord of the rings": [
     {
-      "id": 15,
+      "id": 2,
       "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 3566,
+      "originPlanet": "EARTH",
+      "age": null,
+      "physicalTraits": [
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 8,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 12775,
+      "physicalTraits": []
+    },
+    {
+      "id": 25,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": null,
+      "physicalTraits": [
+        "SHORT",
+        "BULKY"
+      ]
+    },
+    {
+      "id": 27,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": 19272,
+      "physicalTraits": [
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 29,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 10461,
+      "physicalTraits": []
+    },
+    {
+      "id": 30,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": null,
+      "physicalTraits": [
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 43,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 107,
+      "physicalTraits": [
+        "SHORT"
+      ]
+    },
+    {
+      "id": 59,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 118,
+      "physicalTraits": [
+        "SHORT"
+      ]
+    },
+    {
+      "id": 70,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 148,
+      "physicalTraits": [
+        "SHORT",
+        "BULKY"
+      ]
+    },
+    {
+      "id": 72,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 124,
+      "physicalTraits": [
+        "BULKY"
+      ]
+    },
+    {
+      "id": 81,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 1112,
       "physicalTraits": [
         "BLONDE",
-        "TALL"
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 84,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": null,
+      "physicalTraits": [
+        "SHORT",
+        "BULKY"
+      ]
+    },
+    {
+      "id": 109,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 23,
+      "physicalTraits": [
+        "BULKY",
+        "SHORT"
+      ]
+    },
+    {
+      "id": 117,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 35,
+      "physicalTraits": [
+        "BULKY",
+        "SHORT"
+      ]
+    },
+    {
+      "id": 120,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": null,
+      "physicalTraits": [
+        "BULKY"
+      ]
+    },
+    {
+      "id": 129,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 6606,
+      "physicalTraits": [
+        "BLONDE",
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 134,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 14388,
+      "physicalTraits": [
+        "BLONDE",
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 137,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 7128,
+      "physicalTraits": []
+    },
+    {
+      "id": 155,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 18957,
+      "physicalTraits": [
+        "POINTY_EARS",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 163,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 13035,
+      "physicalTraits": []
+    },
+    {
+      "id": 166,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 14694,
+      "physicalTraits": []
+    },
+    {
+      "id": 184,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": 64,
+      "physicalTraits": [
+        "SHORT"
+      ]
+    },
+    {
+      "id": 192,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 14463,
+      "physicalTraits": []
+    },
+    {
+      "id": 197,
+      "isHumanoid": true,
+      "originPlanet": "EARTH",
+      "age": 13,
+      "physicalTraits": [
+        "SHORT",
+        "BULKY"
+      ]
+    }
+  ],
+  "Undefined": [
+    {
+      "id": 0,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": null,
+      "physicalTraits": [
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 4,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": 17601,
+      "physicalTraits": []
+    },
+    {
+      "id": 5,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 5955,
+      "physicalTraits": []
+    },
+    {
+      "id": 11,
+      "isHumanoid": null,
+      "originPlanet": "KASHYYYK",
+      "age": null,
+      "physicalTraits": [
+        "TALL",
+        "HAIRY"
       ]
     },
     {
@@ -1399,39 +1342,82 @@
       "physicalTraits": []
     },
     {
-      "id": 22,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 2705,
+      "id": 18,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": 10026,
       "physicalTraits": [
-        "TALL",
-        "BLONDE"
+        "POINTY_EARS"
       ]
     },
     {
-      "id": 45,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 3731,
+      "id": 23,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": 81,
       "physicalTraits": []
     },
     {
-      "id": 55,
+      "id": 24,
       "isHumanoid": true,
-      "originPlanet": "ASGARD",
+      "originPlanet": null,
+      "age": 12488,
+      "physicalTraits": []
+    },
+    {
+      "id": 26,
+      "isHumanoid": null,
+      "originPlanet": "KASHYYYK",
       "age": null,
+      "physicalTraits": []
+    },
+    {
+      "id": 28,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 175,
+      "physicalTraits": []
+    },
+    {
+      "id": 33,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 134,
       "physicalTraits": [
-        "BLONDE",
-        "TALL"
+        "SHORT"
       ]
     },
     {
-      "id": 56,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": null,
+      "id": 35,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": 184,
       "physicalTraits": [
-        "BLONDE"
+        "SHORT",
+        "BULKY"
+      ]
+    },
+    {
+      "id": 36,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": null,
+      "physicalTraits": []
+    },
+    {
+      "id": 44,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": null,
+      "physicalTraits": []
+    },
+    {
+      "id": 47,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 153,
+      "physicalTraits": [
+        "TALL"
       ]
     },
     {
@@ -1444,6 +1430,41 @@
       ]
     },
     {
+      "id": 58,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 18934,
+      "physicalTraits": [
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 60,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": null,
+      "physicalTraits": []
+    },
+    {
+      "id": 61,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 2954,
+      "physicalTraits": [
+        "BLONDE",
+        "TALL"
+      ]
+    },
+    {
+      "id": 62,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": null,
+      "physicalTraits": [
+        "POINTY_EARS"
+      ]
+    },
+    {
       "id": 64,
       "isHumanoid": null,
       "originPlanet": "ASGARD",
@@ -1453,149 +1474,11 @@
       ]
     },
     {
-      "id": 74,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": null,
-      "physicalTraits": [
-        "BLONDE",
-        "TALL"
-      ]
-    },
-    {
-      "id": 90,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 3526,
-      "physicalTraits": [
-        "TALL"
-      ]
-    },
-    {
-      "id": 95,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 2340,
-      "physicalTraits": [
-        "TALL"
-      ]
-    },
-    {
-      "id": 103,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 1446,
-      "physicalTraits": []
-    },
-    {
-      "id": 106,
+      "id": 66,
       "isHumanoid": null,
-      "originPlanet": "ASGARD",
+      "originPlanet": "EARTH",
       "age": null,
       "physicalTraits": [
-        "BLONDE"
-      ]
-    },
-    {
-      "id": 112,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": null,
-      "physicalTraits": []
-    },
-    {
-      "id": 124,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 4869,
-      "physicalTraits": [
-        "BLONDE",
-        "TALL"
-      ]
-    },
-    {
-      "id": 140,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 4297,
-      "physicalTraits": []
-    },
-    {
-      "id": 159,
-      "isHumanoid": null,
-      "originPlanet": "ASGARD",
-      "age": null,
-      "physicalTraits": []
-    },
-    {
-      "id": 160,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 1134,
-      "physicalTraits": [
-        "TALL",
-        "BLONDE"
-      ]
-    },
-    {
-      "id": 173,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 1732,
-      "physicalTraits": [
-        "TALL",
-        "BLONDE"
-      ]
-    },
-    {
-      "id": 176,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 289,
-      "physicalTraits": [
-        "TALL",
-        "BLONDE"
-      ]
-    },
-    {
-      "id": 194,
-      "isHumanoid": true,
-      "originPlanet": "ASGARD",
-      "age": 1123,
-      "physicalTraits": []
-    }
-  ],
-  "ENDOR": [
-    {
-      "id": 16,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": null,
-      "physicalTraits": []
-    },
-    {
-      "id": 40,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": 17,
-      "physicalTraits": [
-        "HAIRY"
-      ]
-    },
-    {
-      "id": 50,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": 53,
-      "physicalTraits": []
-    },
-    {
-      "id": 63,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": 3,
-      "physicalTraits": [
-        "HAIRY",
         "SHORT"
       ]
     },
@@ -1610,13 +1493,27 @@
       ]
     },
     {
-      "id": 79,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": null,
+      "id": 78,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 6094,
+      "physicalTraits": []
+    },
+    {
+      "id": 82,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 10791,
       "physicalTraits": [
-        "HAIRY"
+        "POINTY_EARS"
       ]
+    },
+    {
+      "id": 86,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": null,
+      "physicalTraits": []
     },
     {
       "id": 87,
@@ -1644,74 +1541,160 @@
       ]
     },
     {
-      "id": 94,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
+      "id": 93,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": 9719,
+      "physicalTraits": []
+    },
+    {
+      "id": 96,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": null,
+      "physicalTraits": [
+        "BULKY"
+      ]
+    },
+    {
+      "id": 102,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 29,
+      "physicalTraits": []
+    },
+    {
+      "id": 106,
+      "isHumanoid": null,
+      "originPlanet": "ASGARD",
+      "age": null,
+      "physicalTraits": [
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 110,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": 178,
+      "physicalTraits": [
+        "SHORT"
+      ]
+    },
+    {
+      "id": 111,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 82,
+      "physicalTraits": []
+    },
+    {
+      "id": 113,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 14,
+      "physicalTraits": []
+    },
+    {
+      "id": 123,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": 42,
+      "physicalTraits": [
+        "BULKY",
+        "SHORT"
+      ]
+    },
+    {
+      "id": 128,
+      "isHumanoid": null,
+      "originPlanet": null,
       "age": null,
       "physicalTraits": []
     },
     {
-      "id": 99,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": 1,
-      "physicalTraits": [
-        "SHORT",
-        "HAIRY"
-      ]
-    },
-    {
-      "id": 100,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": 4,
-      "physicalTraits": [
-        "SHORT",
-        "HAIRY"
-      ]
-    },
-    {
-      "id": 126,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": 60,
-      "physicalTraits": [
-        "SHORT"
-      ]
-    },
-    {
-      "id": 143,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": null,
-      "physicalTraits": [
-        "SHORT",
-        "HAIRY"
-      ]
-    },
-    {
-      "id": 161,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": 58,
+      "id": 130,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": 1463,
       "physicalTraits": []
     },
     {
-      "id": 180,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": 31,
+      "id": 139,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 183,
+      "physicalTraits": []
+    },
+    {
+      "id": 142,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": 114,
+      "physicalTraits": []
+    },
+    {
+      "id": 147,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": null,
+      "physicalTraits": []
+    },
+    {
+      "id": 149,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 43,
       "physicalTraits": [
         "SHORT"
       ]
     },
     {
-      "id": 182,
+      "id": 151,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": null,
+      "physicalTraits": []
+    },
+    {
+      "id": 153,
+      "isHumanoid": true,
+      "originPlanet": null,
+      "age": 3701,
+      "physicalTraits": []
+    },
+    {
+      "id": 159,
+      "isHumanoid": null,
+      "originPlanet": "ASGARD",
+      "age": null,
+      "physicalTraits": []
+    },
+    {
+      "id": 164,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 3783,
+      "physicalTraits": [
+        "TALL",
+        "BLONDE"
+      ]
+    },
+    {
+      "id": 168,
       "isHumanoid": false,
-      "originPlanet": "ENDOR",
+      "originPlanet": null,
+      "age": null,
+      "physicalTraits": []
+    },
+    {
+      "id": 181,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
       "age": null,
       "physicalTraits": [
-        "SHORT"
+        "POINTY_EARS",
+        "BLONDE"
       ]
     },
     {
@@ -1724,11 +1707,24 @@
       ]
     },
     {
-      "id": 186,
-      "isHumanoid": false,
-      "originPlanet": "ENDOR",
-      "age": 18,
-      "physicalTraits": []
+      "id": 187,
+      "isHumanoid": null,
+      "originPlanet": "EARTH",
+      "age": null,
+      "physicalTraits": [
+        "BLONDE",
+        "POINTY_EARS"
+      ]
+    },
+    {
+      "id": 190,
+      "isHumanoid": null,
+      "originPlanet": null,
+      "age": 4555,
+      "physicalTraits": [
+        "BLONDE",
+        "POINTY_EARS"
+      ]
     },
     {
       "id": 191,
